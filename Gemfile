@@ -7,4 +7,4 @@ gemspec
 gem "minitest", "~> 6.1"
 gem "rake", "~> 13.4"
 gem "rubocop", "~> 1.93.0", require: false
-gem "rubocop-minitest", "~> 0.41.0", require: false
+gem "rubocop-minitest", "~> 0.42.0", require: false
